@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitor Martins dos Santos — Analista de TI | Infraestrutura, Redes & Segurança</title>
+  <meta name="description"
+    content="Portfólio profissional de Vitor Martins dos Santos — Analista de TI com foco em Infraestrutura, Suporte Técnico Avançado, Redes, Segurança e soluções operacionais." />
+
+  <!-- Tipografia limpa (com fallback nativo caso carregue offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Folha de estilos principal -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Link de acessibilidade para pular direto ao conteúdo -->
+  <a class="skip-link" href="#inicio">Pular para o conteúdo principal</a>
+
+  <!-- =====================================================================
+       MENU FIXO NO TOPO (Navbar com efeito blur leve)
+  ====================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link is-active" href="#inicio">Início</a></li>
+          <li><a class="nav__link" href="#sobre">Sobre mim</a></li>
+          <li><a class="nav__link" href="#infra">Infra &amp; Redes</a></li>
+          <li><a class="nav__link" href="#projetos">Projetos</a></li>
+          <li><a class="nav__link" href="#certificados">Certificados</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão do menu mobile -->
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menu de navegação"
+        aria-expanded="false" aria-controls="nav-mobile">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="6" x2="20" y2="6" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="18" x2="20" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menu dropdown mobile -->
+    <div class="nav-mobile" id="nav-mobile" hidden>
+      <div class="container">
+        <ul class="nav-mobile__list">
+          <li><a class="nav-mobile__link" href="#inicio">Início</a></li>
+          <li><a class="nav-mobile__link" href="#sobre">Sobre mim</a></li>
+          <li><a class="nav-mobile__link" href="#infra">Infra &amp; Redes</a></li>
+          <li><a class="nav-mobile__link" href="#projetos">Projetos</a></li>
+          <li><a class="nav-mobile__link" href="#certificados">Certificados</a></li>
+          <li><a class="nav-mobile__link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         1. HERO (INÍCIO)
+    ==================================================================== -->
+    <section class="hero" id="inicio">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__main reveal">
+          <div class="hero__eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Operação de TI · Infraestrutura · Sistemas &amp; IA</span>
+          </div>
+
+          <h1 class="hero__title">Vitor Martins dos Santos</h1>
+
+          <p class="hero__subtitle">
+            Analista de TI | Infraestrutura, Suporte Avançado, Redes &amp; Segurança
+          </p>
+
+          <p class="hero__description">
+            Foco em estabilidade operacional, administração de sistemas, resolução ágil de incidentes e criação de
+            sistemas internos, automações e agentes de IA práticos para o dia a dia.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projetos" class="btn btn--primary">
+              <span>Ver Projetos</span>
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contato" class="btn btn--secondary">
+              <span>Entrar em Contato</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Resumo técnico discreto em pilares -->
+        <aside class="hero__pillars reveal" aria-label="Pilares de atuação">
+          <div class="pillar-item">
+            <span class="pillar-item__label">Atuação Principal</span>
+            <strong class="pillar-item__value">Infraestrutura, Suporte N2/N3 &amp; Segurança</strong>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-item__label">Ambiente Crítico</span>
+            <strong class="pillar-item__value">T.I Hospitalar (Sistemas SUS - PEP) </strong>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-item__label">Servidores &amp; Monitoramento</span>
+            <strong class="pillar-item__value">Windows Server · Linux · Docker · Zabbix</strong>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-item__label">Diferencial</span>
+            <strong class="pillar-item__value">Sistemas Internos, Automação &amp; Agentes de IA</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. SOBRE MIM
+    ==================================================================== -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">01 / Perfil Profissional</span>
+          <h2 class="section__title">Sobre mim</h2>
+        </div>
+
+        <div class="about">
+          <!-- Coluna esquerda: Foto de perfil com fallback automático elegante -->
+          <div class="about__media reveal">
+            <div class="avatar-frame" id="avatar-frame">
+              <img src="./assets/foto-perfil.jpg" alt="Foto de perfil de Vitor Martins dos Santos"
+                class="avatar-frame__img" id="profile-photo" loading="lazy" />
+              <!-- Fallback exibido automaticamente se ./assets/foto-perfil.jpg não existir -->
+              <div class="avatar-frame__fallback" aria-hidden="true">
+                <span class="avatar-frame__initials">VM</span>
+                <span class="avatar-frame__hint">Vitor Martins</span>
+              </div>
+            </div>
+
+            <div class="about__quick-meta">
+              <span class="meta-chip">
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Suzano – SP
+              </span>
+              <span class="meta-chip">
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+                  <line x1="6" x2="6.01" y1="6" y2="6" />
+                  <line x1="6" x2="6.01" y1="18" y2="18" />
+                </svg>
+                Infraestrutura &amp; Suporte
+              </span>
+              <span class="meta-chip">
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 8V4H8" />
+                  <rect width="16" height="12" x="4" y="8" rx="2" />
+                  <path d="M2 14h2" />
+                  <path d="M20 14h2" />
+                  <path d="M15 13v2" />
+                  <path d="M9 13v2" />
+                </svg>
+                Sistemas &amp; Agentes de IA
+              </span>
+              <span class="meta-chip">
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                  <path d="M2 12h20" />
+                </svg>
+                Espanhol Avançado · Inglês Interm.
+              </span>
+            </div>
+          </div>
+
+          <!-- Coluna direita: Texto objetivo -->
+          <div class="about__body reveal">
+            <p class="about__lead">
+              Analista de Tecnologia da Informação com atuação sólida em administração de servidores, redes, segurança e
+              suporte a ambientes hospitalares de alta criticidade.
+            </p>
+            <p>
+              Atuo diretamente na sustentação e modernização da infraestrutura tecnológica hospitalar (Hospital
+              Maternidade de Arujá e Hospital Maternidade de Suzano), gerenciando servidores Windows Server (Active
+              Directory, DNS, DHCP, File Server) e Linux (Ubuntu Server), switches, access points, monitoramento
+              proativo com Zabbix, atendimento via GLPI e sistemas assistenciais como PRONTOS, SMPEP e CADSUS — além do
+              treinamento contínuo de equipes.
+            </p>
+            <p>
+              Como frente complementar à infraestrutura, também atuo no desenvolvimento de sistemas web/mobile
+              autogerenciados (Self-Hosted), integrações via APIs REST, automação de fluxos (n8n, Python e JavaScript)
+              e criação de <strong>Agentes de Inteligência Artificial</strong> aplicados à operação — como abertura
+              conversacional de chamados — sempre com foco em eliminar gargalos manuais, padronizar rotinas e gerar
+              rastreabilidade.
+            </p>
+
+            <div class="about__highlights">
+              <div class="highlight-box">
+                <span class="highlight-box__title">Organização</span>
+                <p class="highlight-box__text">Inventário estruturado, gestão de chamados e controle de mudanças.</p>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-box__title">Documentação</span>
+                <p class="highlight-box__text">POPs, manuais técnicos, checklists padronizados e base de conhecimento.
+                </p>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-box__title">Estabilidade</span>
+                <p class="highlight-box__text">Monitoramento preventivo, rotinas de backup e resposta rápida a
+                  incidentes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. INFRAESTRUTURA, SUPORTE & REDES (SEÇÃO EM DESTAQUE)
+    ==================================================================== -->
+    <section class="section section--tinted" id="infra">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">02 / Especialidade Principal</span>
+          <h2 class="section__title">Infraestrutura, Suporte &amp; Redes</h2>
+          <p class="section__subtitle">
+            Base técnica voltada para continuidade do negócio, segurança operacional e atendimento estruturado.
+          </p>
+        </div>
+
+        <div class="infra-grid">
+          <!-- Card 1: Suporte Técnico & Sistemas -->
+          <article class="infra-card reveal">
+            <div class="infra-card__header">
+              <div class="infra-card__icon" aria-hidden="true">
+                <!-- Lucide: monitor-check -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="m9 10 2 2 4-4" />
+                  <rect width="20" height="14" x="2" y="3" rx="2" />
+                  <path d="M12 17v4" />
+                  <path d="M8 21h8" />
+                </svg>
+              </div>
+              <h3 class="infra-card__title">Suporte Técnico &amp; Sistemas</h3>
+            </div>
+            <p class="infra-card__desc">
+              Atendimento estruturado com foco em causa raiz, estabilidade de estações e capacitação dos usuários
+              finais.
+            </p>
+            <ul class="infra-card__list">
+              <li>Atendimento técnico N2/N3 presencial e remoto (GLPI, AnyDesk)</li>
+              <li>Implantação e suporte a sistemas hospitalares (PRONTOS, SMPEP, CADSUS)</li>
+              <li>Troubleshooting de estações, impressoras, periféricos e CFTV</li>
+              <li>Treinamento operacional de equipes e usuários finais</li>
+            </ul>
+            <!--
+              ESPAÇO OPCIONAL PARA IMAGEM/DIAGRAMA:
+              Quando quiser adicionar um diagrama, basta inserir:
+              <img src="./assets/diagrama-suporte.png" alt="Fluxo de suporte N2/N3" />
+              dentro da div .infra-card__slot abaixo e remover os spans internos.
+            -->
+            <div class="infra-card__slot" aria-label="Espaço reservado para diagrama de fluxo de suporte">
+              <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                <circle cx="9" cy="9" r="2" />
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+              </svg>
+              <span>Espaço para diagrama · Fluxo de Suporte</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Infraestrutura, Linux & Containers -->
+          <article class="infra-card reveal">
+            <div class="infra-card__header">
+              <div class="infra-card__icon" aria-hidden="true">
+                <!-- Lucide: server -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+                  <line x1="6" x2="6.01" y1="6" y2="6" />
+                  <line x1="6" x2="6.01" y1="18" y2="18" />
+                </svg>
+              </div>
+              <h3 class="infra-card__title">Infraestrutura, Servidores &amp; Monitoramento</h3>
+            </div>
+            <p class="infra-card__desc">
+              Administração de servidores on-premise e cloud com isolamento em containers, monitoramento proativo e
+              rotinas de continuidade.
+            </p>
+            <ul class="infra-card__list">
+              <li>Windows Server (Active Directory, DNS, DHCP, File Server) e Ubuntu Server</li>
+              <li>Containers e serviços self-hosted com Docker, Portainer e Nginx</li>
+              <li>Monitoramento em tempo real de links e servidores via Zabbix e Grafana</li>
+              <li>Fundamentos AWS Cloud (EC2, VPC, S3, RDS) e rotinas de backup</li>
+            </ul>
+            <!-- ESPAÇO OPCIONAL PARA IMAGEM/DIAGRAMA -->
+            <div class="infra-card__slot" aria-label="Espaço reservado para arquitetura de servidores">
+              <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                <circle cx="9" cy="9" r="2" />
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+              </svg>
+              <span>Espaço para diagrama · Stack Linux &amp; Docker</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Redes & Conectividade -->
+          <article class="infra-card reveal">
+            <div class="infra-card__header">
+              <div class="infra-card__icon" aria-hidden="true">
+                <!-- Lucide: network -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="16" y="16" width="6" height="6" rx="1" />
+                  <rect x="2" y="16" width="6" height="6" rx="1" />
+                  <rect x="9" y="2" width="6" height="6" rx="1" />
+                  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+                  <path d="M12 12V8" />
+                </svg>
+              </div>
+              <h3 class="infra-card__title">Redes &amp; Conectividade</h3>
+            </div>
+            <p class="infra-card__desc">
+              Mapeamento, análise de falhas e organização da infraestrutura física e lógica para manter os setores
+              conectados.
+            </p>
+            <ul class="infra-card__list">
+              <li>Administração de redes corporativas, switches e access points</li>
+              <li>Diagnóstico de links, latência, perda de pacotes e disponibilidade</li>
+              <li>Serviços essenciais de rede (DNS, DHCP) e rede híbrida</li>
+              <li>Gestão de ativos de TI e inventário de equipamentos por setor</li>
+            </ul>
+            <!-- ESPAÇO OPCIONAL PARA IMAGEM/DIAGRAMA -->
+            <div class="infra-card__slot" aria-label="Espaço reservado para topologia de rede">
+              <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                <circle cx="9" cy="9" r="2" />
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+              </svg>
+              <span>Espaço para diagrama · Topologia de Rede</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Segurança & Documentação -->
+          <article class="infra-card reveal">
+            <div class="infra-card__header">
+              <div class="infra-card__icon" aria-hidden="true">
+                <!-- Lucide: shield-check -->
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <h3 class="infra-card__title">Segurança &amp; Documentação</h3>
+            </div>
+            <p class="infra-card__desc">
+              Controles preventivos, rastreabilidade operacional e processos bem definidos para reduzir riscos e
+              dependência tácita.
+            </p>
+            <ul class="infra-card__list">
+              <li>Configuração de endpoints de segurança em rede híbrida e hardening básico</li>
+              <li>Políticas de permissões, Active Directory e boas práticas de acesso</li>
+              <li>Elaboração de POPs, manuais técnicos e checklists operacionais</li>
+              <li>Auditoria de processos, indicadores de SLA e testes de qualidade (QA)</li>
+            </ul>
+            <!-- ESPAÇO OPCIONAL PARA IMAGEM/DIAGRAMA -->
+            <div class="infra-card__slot" aria-label="Espaço reservado para fluxo de segurança e documentação">
+              <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                <circle cx="9" cy="9" r="2" />
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+              </svg>
+              <span>Espaço para diagrama · Governança &amp; POPs</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Frente complementar discreta: Desenvolvimento, Automação & IA -->
+        <aside class="infra-complement reveal" aria-label="Atuação complementar em Desenvolvimento e Inteligência Artificial">
+          <div class="infra-complement__head">
+            <div class="infra-card__icon" aria-hidden="true">
+              <!-- Lucide: bot -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 8V4H8" />
+                <rect width="16" height="12" x="4" y="8" rx="2" />
+                <path d="M2 14h2" />
+                <path d="M20 14h2" />
+                <path d="M15 13v2" />
+                <path d="M9 13v2" />
+              </svg>
+            </div>
+            <div>
+              <span class="infra-complement__eyebrow">Atuação Complementar</span>
+              <h3 class="infra-card__title">Desenvolvimento de Sistemas, Automação &amp; Inteligência Artificial</h3>
+            </div>
+          </div>
+
+          <p class="infra-complement__desc">
+            Além da base em infraestrutura, suporte e segurança, também desenvolvo aplicações internas sob medida,
+            integrações de APIs e <strong>Agentes de IA autônomos</strong> para automatizar atendimentos, reduzir
+            tarefas repetitivas e acelerar a operação de TI.
+          </p>
+
+          <div class="infra-complement__tags">
+            <span class="tech-tag">Sistemas Web &amp; Mobile (PWA)</span>
+            <span class="tech-tag">Python (POO) &amp; JavaScript</span>
+            <span class="tech-tag">Agentes de IA Autônomos</span>
+            <span class="tech-tag">IA Generativa &amp; Engenharia de Prompt</span>
+            <span class="tech-tag">n8n &amp; Integração de APIs REST</span>
+            <span class="tech-tag">Soluções Self-Hosted</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. PROJETOS (RENDERIZADOS DINAMICAMENTE PELO script.js)
+    ==================================================================== -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">03 / Soluções Desenvolvidas</span>
+          <h2 class="section__title">Projetos</h2>
+          <p class="section__subtitle">
+            Sistemas internos, ferramentas operacionais e automações com IA criadas para resolver gargalos reais do dia
+            a dia. Clique em um projeto para ver telas, arquitetura e impacto.
+          </p>
+        </div>
+
+        <!-- Grade preenchida automaticamente a partir do array PROJECTS em script.js -->
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. CERTIFICADOS & FORMAÇÃO (RENDERIZADOS PELO script.js)
+    ==================================================================== -->
+    <section class="section section--tinted" id="certificados">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">04 / Qualificação Técnica</span>
+          <h2 class="section__title">Certificados &amp; Formação</h2>
+          <p class="section__subtitle">
+            Base acadêmica, formação técnica e trilha contínua em infraestrutura, redes e segurança da informação.
+          </p>
+        </div>
+
+        <!-- Filtros por área preenchidos automaticamente pelo script.js -->
+        <div class="certs-filters reveal" id="certs-filters" role="tablist"
+          aria-label="Filtrar certificados por categoria"></div>
+
+        <!-- Grade preenchida automaticamente a partir do array CERTIFICATES em script.js -->
+        <div class="certs-grid" id="certs-grid" aria-live="polite"></div>
+
+        <!-- Botão expandir / recolher todos os certificados -->
+        <div class="certs-actions" id="certs-actions"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CONTATO
+    ==================================================================== -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-box__intro">
+            <span class="section__eyebrow">05 / Contato</span>
+            <h2 class="section__title">Vamos conversar</h2>
+            <p class="section__subtitle">
+              Aberto a oportunidades em Infraestrutura, Suporte Avançado, Administração de Sistemas, Redes e Segurança.
+              Escolha o canal de sua preferência:
+            </p>
+          </div>
+
+          <!--
+            CONTATOS DIRETOS (LinkedIn e E-mail)
+          -->
+          <div class="contact-grid">
+            <!-- LinkedIn -->
+            <a class="contact-card" href="https://www.linkedin.com/in/vitormrts" target="_blank"
+              rel="noopener noreferrer">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="contact-card__label">LinkedIn</span>
+                <strong class="contact-card__value">linkedin.com/in/vitormrts</strong>
+              </div>
+              <svg class="contact-card__arrow icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </a>
+
+            <!-- E-mail (com botão rápido para copiar) -->
+            <div class="contact-card contact-card--email">
+              <a class="contact-card__main-link" href="mailto:2001vitormartins@gmail.com">
+                <div class="contact-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </div>
+                <div class="contact-card__body">
+                  <span class="contact-card__label">E-mail</span>
+                  <strong class="contact-card__value" id="contact-email-text">2001vitormartins@gmail.com</strong>
+                </div>
+              </a>
+              <button type="button" class="copy-btn" id="copy-email-btn" data-email="2001vitormartins@gmail.com"
+                aria-label="Copiar endereço de e-mail" title="Copiar e-mail">
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span class="copy-btn__label">Copiar</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       RODAPÉ
+  ====================================================================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Vitor Martins &mdash; Portfólio de TI</p>
+      <a href="#inicio" class="footer__top">
+        Voltar ao topo
+        <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL DE DETALHES DO PROJETO
+  ====================================================================== -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+    aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="document">
+      <div class="modal__header">
+        <div class="modal__header-meta">
+          <span class="badge" id="modal-category"></span>
+          <h3 class="modal__title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn modal__close" id="modal-close-btn" aria-label="Fechar detalhes do projeto"
+          data-close-modal>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal__body">
+        <!-- Galeria de imagens (ou visualização estilizada quando o projeto não possui prints) -->
+        <div class="modal-gallery" id="modal-gallery"></div>
+
+        <!-- Conteúdo estruturado do projeto -->
+        <div class="modal-details">
+          <div class="modal-block">
+            <h4 class="modal-block__heading">Resumo do Projeto</h4>
+            <p class="modal-block__text" id="modal-summary"></p>
+          </div>
+
+          <div class="modal-block">
+            <h4 class="modal-block__heading">Problema Resolvido</h4>
+            <p class="modal-block__text" id="modal-problem"></p>
+          </div>
+
+          <div class="modal-block">
+            <h4 class="modal-block__heading">Tecnologias &amp; Arquitetura</h4>
+            <p class="modal-block__text" id="modal-architecture"></p>
+            <div class="tech-list" id="modal-tech-list"></div>
+          </div>
+
+          <div class="modal-block modal-block--impact">
+            <h4 class="modal-block__heading">Resultado &amp; Impacto</h4>
+            <p class="modal-block__text" id="modal-impact"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       LIGHTBOX PARA AMPLIAÇÃO DAS PRINTS E CERTIFICADOS
+  ====================================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem"
+    aria-hidden="true">
+    <div class="lightbox__backdrop" data-close-lightbox></div>
+    <button type="button" class="lightbox__close" id="lightbox-close-btn" aria-label="Fechar ampliação"
+      data-close-lightbox>
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 6 6 18" />
+        <path d="m6 6 12 12" />
+      </svg>
+    </button>
+
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Imagem anterior">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="m15 18-6-6 6-6" />
+      </svg>
+    </button>
+
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+    </figure>
+
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Próxima imagem">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="m9 18 6-6-6-6" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Script principal (dados de projetos, certificados, animações e modais) -->
+  <script src="./script.js"></script>
+</body>
+
+</html>
